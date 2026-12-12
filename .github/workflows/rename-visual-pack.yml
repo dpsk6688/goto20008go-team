@@ -1,0 +1,21 @@
+name: rename-visual-pack
+on:
+  push:
+    branches: [assets/visual-pack-2026-12-11]
+    paths: [.github/workflows/rename-visual-pack.yml]
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: assets/visual-pack-2026-12-11
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git mv "assets/-2026-12-11-.zip" "assets/视觉四件定版包-2026-12-11.zip"
+          git rm .github/workflows/rename-visual-pack.yml
+          git commit -m "修正文件名：视觉四件定版包-2026-12-11.zip"
+          git push origin HEAD:assets/visual-pack-2026-12-11
