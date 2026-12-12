@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <rect width="1600" height="1200" fill="#f7f5f0"/>
+  <text x="800" y="105" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="64" font-weight="bold" fill="#1a1a2e">智联 · LOOP</text>
+  <text x="800" y="165" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="34" fill="#555">意图驱动 ＋ 人做仲裁</text>
+
+  <!-- loop arrows circle -->
+  <circle cx="800" cy="640" r="330" fill="none" stroke="#c9c2b4" stroke-width="6" stroke-dasharray="14 12"/>
+
+  <!-- center -->
+  <circle cx="800" cy="640" r="150" fill="#1a1a2e"/>
+  <text x="800" y="618" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="44" font-weight="bold" fill="#f7f5f0">人</text>
+  <text x="800" y="672" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="30" fill="#f0b429">意图 · 仲裁 · 验收</text>
+
+  <!-- node 1 top: 需求端 -->
+  <g>
+    <rect x="590" y="215" width="420" height="150" rx="36" fill="#ffffff" stroke="#1a1a2e" stroke-width="5"/>
+    <text x="800" y="278" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="42" font-weight="bold" fill="#1a1a2e">① 需求端</text>
+    <text x="800" y="328" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="30" fill="#555">方向 · 意义 · 价值选择</text>
+  </g>
+  <!-- node 2 right: 执行端 -->
+  <g>
+    <rect x="1080" y="565" width="420" height="150" rx="36" fill="#ffffff" stroke="#2563eb" stroke-width="5"/>
+    <text x="1290" y="628" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="42" font-weight="bold" fill="#2563eb">② 执行端</text>
+    <text x="1290" y="678" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="30" fill="#555">机机协同 · 有序推进</text>
+  </g>
+  <!-- node 3 bottom: 验证端 -->
+  <g>
+    <rect x="590" y="915" width="420" height="150" rx="36" fill="#ffffff" stroke="#059669" stroke-width="5"/>
+    <text x="800" y="978" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="42" font-weight="bold" fill="#059669">③ 验证端</text>
+    <text x="800" y="1028" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="30" fill="#555">机做人验 · 实效三数</text>
+  </g>
+  <!-- node 4 left: 输出端 -->
+  <g>
+    <rect x="100" y="565" width="420" height="150" rx="36" fill="#ffffff" stroke="#d97706" stroke-width="5"/>
+    <text x="310" y="628" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="42" font-weight="bold" fill="#d97706">④ 输出端</text>
+    <text x="310" y="678" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="30" fill="#555">交付 · 验收 · 调优迭代</text>
+  </g>
+
+  <!-- arrows -->
+  <path d="M 1030 330 Q 1180 420 1240 540" fill="none" stroke="#2563eb" stroke-width="8" marker-end="url(#ah)"/>
+  <path d="M 1240 760 Q 1180 880 1030 950" fill="none" stroke="#059669" stroke-width="8" marker-end="url(#ah)"/>
+  <path d="M 570 950 Q 420 880 360 760" fill="none" stroke="#d97706" stroke-width="8" marker-end="url(#ah)"/>
+  <path d="M 360 540 Q 420 420 570 330" fill="none" stroke="#1a1a2e" stroke-width="8" marker-end="url(#ah)"/>
+  <defs>
+    <marker id="ah" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 z" fill="#444"/>
+    </marker>
+  </defs>
+
+  <text x="800" y="1145" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="30" fill="#888">沟通与协同的网络本身 · 先锚定，再测试，再调优</text>
+</svg>
