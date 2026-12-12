@@ -1,0 +1,27 @@
+name: zhilian-heartbeat-trial
+
+# Zhilian resident-post heartbeat trial (2026-12-12 proposal, board #38 comment 7649618265)
+# Test first, credentials later: this workflow holds no secrets and writes nothing.
+# The run history itself is the heartbeat ledger: actual fire times, gaps, disconnects.
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: zhilian-heartbeat-trial
+  cancel-in-progress: false
+
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Record heartbeat
+        run: |
+          echo "heartbeat_utc=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          echo "event=${{ github.event_name }}"
+          echo "run_id=${{ github.run_id }}"
